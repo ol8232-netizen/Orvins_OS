@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d1c">
+  <title>Orvins OS</title>
+  <link rel="stylesheet" href="styles.css?v=20261203.1">
+</head>
+<body>
+  <div id="bootScreen" class="boot-screen">
+    <div class="boot-logo">ORVINS<span> OS</span></div>
+    <div class="boot-subtitle">YOUR PERSONAL WEB OPERATING SYSTEM</div>
+    <div class="boot-track"><i></i></div>
+    <div class="boot-status">Starting Orvins OS...</div>
+  </div>
+
+  <main id="desktop" class="desktop hidden">
+    <div id="desktopIcons" class="desktop-icons">
+      <button class="desktop-icon" data-app="explorer"><span class="app-icon">📁</span><span>File Explorer</span></button>
+      <button class="desktop-icon" data-app="browser"><span class="app-icon">🌐</span><span>Browser</span></button>
+      <button class="desktop-icon" data-app="code"><span class="app-icon">💻</span><span>Code Studio</span></button>
+      <button class="desktop-icon" data-app="store"><span class="app-icon">🛍️</span><span>App Store</span></button>
+      <button class="desktop-icon" data-app="games"><span class="app-icon">🎮</span><span>Games Hub</span></button>
+      <button class="desktop-icon" data-app="settings"><span class="app-icon">⚙️</span><span>Settings</span></button>
+      <button class="desktop-icon" data-app="calculator"><span class="app-icon">🧮</span><span>Calculator</span></button>
+      <button class="desktop-icon" data-app="editor"><span class="app-icon">📝</span><span>Text Editor</span></button>
+      <button class="desktop-icon" data-app="music"><span class="app-icon">🎵</span><span>Music Player</span></button>
+      <button class="desktop-icon" data-app="video"><span class="app-icon">🎬</span><span>Video Player</span></button>
+      <button class="desktop-icon" data-app="images"><span class="app-icon">🖼️</span><span>Image Viewer</span></button>
+      <button class="desktop-icon" data-app="pdf"><span class="app-icon">📕</span><span>PDF Reader</span></button>
+      <button class="desktop-icon" data-app="monitor"><span class="app-icon">📊</span><span>System Monitor</span></button>
+      <button class="desktop-icon" data-app="recycle"><span class="app-icon">🗑️</span><span>Recycle Bin</span></button>
+    </div>
+    <section id="windowsLayer" class="windows-layer"></section>
+    <div id="startMenu" class="start-menu glass hidden">
+      <div class="start-search"><span>⌕</span><input id="appSearch" placeholder="Search apps"></div>
+      <div class="start-heading"><b>Pinned</b><span>All apps →</span></div>
+      <div id="startApps" class="start-apps"></div>
+      <div class="start-footer"><span>◉ Local profile</span><button id="lockButton">Lock</button></div>
+    </div>
+    <div id="quickPanel" class="quick-panel glass hidden">
+      <div class="quick-grid">
+        <button data-toggle="wifi">◉<small>Network</small></button>
+        <button data-toggle="dnd">☾<small>Do not disturb</small></button>
+        <button data-toggle="sound">♫<small>Sound</small></button>
+        <button data-toggle="theme">◐<small>Theme</small></button>
+      </div>
+      <label class="range-label">Brightness <input id="brightness" type="range" min="65" max="120" value="100"></label>
+      <label class="range-label">Interface volume <input id="volume" type="range" min="0" max="100" value="45"></label>
+      <div class="quick-bottom"><span id="networkState">● Online</span><span id="quickDate"></span></div>
+    </div>
+    <div id="calendarPanel" class="calendar-panel glass hidden">
+      <h3 id="calendarDate"></h3><div id="calendarTime" class="calendar-time"></div>
+      <p id="calendarMonth"></p><div id="calendarGrid" class="calendar-grid"></div>
+    </div>
+    <div id="contextMenu" class="context-menu glass hidden">
+      <button data-action="refresh">↻ Refresh</button>
+      <button data-action="folder">＋ New folder</button>
+      <button data-action="personalize">🎨 Personalize</button>
+      <button data-action="settings">⚙ Settings</button>
+    </div>
+    <div id="notificationStack" class="notification-stack"></div>
+    <div id="lockScreen" class="lock-screen hidden">
+      <div class="lock-time" id="lockTime"></div><div id="lockDate" class="lock-date"></div>
+      <button id="unlockButton">Click to unlock</button>
+    </div>
+    <footer class="taskbar">
+      <button id="startButton" class="taskbar-start" aria-label="Start">⊞</button>
+      <div id="taskbarApps" class="taskbar-apps"></div>
+      <div class="taskbar-tray">
+        <button id="networkButton" title="Quick settings">◉</button>
+        <button id="soundButton" title="Sound">♫</button>
+        <button id="dateButton" class="taskbar-clock"><span id="taskbarTime"></span><small id="taskbarDate"></small></button>
+      </div>
+    </footer>
+  </main>
+  <script src="app.js?v=20261203.1"></script>
+</body>
+</html>
